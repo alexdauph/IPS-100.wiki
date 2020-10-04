@@ -13,10 +13,12 @@
 * [Vue d'ensemble](https://github.com/alexdauph/IPS-100/wiki/Vue-d'ensemble)
 * [Prise de contact avec l'ordinateur](https://github.com/alexdauph/IPS-100/wiki/Prise-de-contact)
 * [Protocole de communication](https://github.com/alexdauph/IPS-100/wiki/Protocole-de-communication)
+
  **Dépannage**
 * [Pannes logicielles](https://github.com/alexdauph/IPS-100/wiki/Pannes-logicielles)
 * [Pannes matérielles](https://github.com/alexdauph/IPS-100/wiki/Pannes-matérielles)
 * [Codes de résultat](https://github.com/alexdauph/IPS-100/wiki/Codes-de-résultat)
+
  **Construction**
 * [Composants](https://github.com/alexdauph/IPS-100/wiki/Composants)
 * [Assemblage](https://github.com/alexdauph/IPS-100/wiki/Assemblage)
