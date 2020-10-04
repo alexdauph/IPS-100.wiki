@@ -1,4 +1,7 @@
 # Discription
-Le périphérique UART3 est simplement un UART. Il permet d’envoyer ou de recevoir des données en logique TTL 3,3V. Le module IPS-100 rend disponible un header 2 broches sur lequel sont connectées les lignes de données TXD et RXD (voir annexe 1.5.1.a). L’utilisateur peut utiliser ce périphérique pour communiquer avec d’autres modules tels qu’un ESP8266 ou simplement pour observer les trames à l’aide d’un oscilloscope. 
+Le périphérique UART3 est simplement un UART. Il permet d’envoyer ou de recevoir des données en logique TTL 3,3V. Le module IPS-100 rend disponible un header 2 broches sur lequel sont connectées les lignes de données TXD et RXD. L’utilisateur peut utiliser ce périphérique pour communiquer avec d’autres modules tels qu’un ESP8266 ou simplement pour observer les trames à l’aide d’un oscilloscope. 
 
-Tout comme le UART1, le logiciel pilote fourni des méthodes permettant de changer les paramètres du UART3. Le UART1 est aussi muni de diodes électroluminescentes (LED3 et LED4) sur ses lignes de données.
+Tout comme le RS232, le logiciel pilote fournit des méthodes permettant de changer les paramètres du UART3. Le RS232 est aussi muni de diodes électroluminescentes (LED3 et LED4) sur ses lignes de données.
+
+#Utilisation
+Code...
