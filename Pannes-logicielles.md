@@ -14,10 +14,10 @@ Les erreurs de temporisation correspondent à une mauvaise temporisation du flux
 
 # Images
 ![Déconnexion accidentelle](https://i.imgur.com/77cyGlU.png)
-_Déconnexion accidentelle_
+<br/>_Déconnexion accidentelle_<br/>
 
 ![Code de résultat « 0x12 (LPC_LOST) »](https://i.imgur.com/tJWUEgZ.png)
-_Code de résultat « 0x12 (LPC_LOST) »_
+<br/>_Code de résultat « 0x12 (LPC_LOST) »_<br/>
 
 ![Erreur de temporisation](https://i.imgur.com/3cpHLdH.png)
-_Erreur de temporisation_
+<br/>_Erreur de temporisation_<br/>
