@@ -1,6 +1,6 @@
 **Wiki**
 
-* [Acceuil](https://www.youtube.com/)
+* [Acceuil](https://github.com/alexdauph/IPS-100/wiki)
 
 **Périphériques**
 
