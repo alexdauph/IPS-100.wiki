@@ -3,5 +3,5 @@ Le périphérique UART3 est simplement un UART. Il permet d’envoyer ou de rece
 
 Tout comme le RS232, le logiciel pilote fournit des méthodes permettant de changer les paramètres du UART3. Le RS232 est aussi muni de diodes électroluminescentes (LED3 et LED4) sur ses lignes de données.
 
-#Utilisation
+# Utilisation
 Code...
