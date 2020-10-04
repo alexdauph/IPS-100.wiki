@@ -12,4 +12,4 @@ Cette couche gère l’envoi et la réception des données sur le port COM virtu
 
 # Images
 ![Couches du logiciel pilote](https://i.imgur.com/aEZi5rr.png)
-<br/>_Couches du logiciel pilote_<br/><br/>
+<br/>**_Couches du logiciel pilote_**<br/><br/>
