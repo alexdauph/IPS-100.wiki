@@ -10,4 +10,8 @@ Cette couche s’occupe du séquencement et de la temporisation des données. Pa
 # Couche inférieure
 Cette couche gère l’envoi et la réception des données sur le port COM virtuel. Elle appelle des méthodes de bas niveau fournies par le système d’exploitation Windows pour communiquer avec le IPS-100. Cette couche s’occupe aussi de détecter la présence d’un module IPS-100.
 
+
+
+
+
 ![Couches du logiciel pilote](https://i.imgur.com/aEZi5rr.png)
