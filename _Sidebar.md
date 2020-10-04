@@ -11,6 +11,7 @@
 # Autres
  **Fonctionnement des circuits**
 * [Vue d'ensemble](https://github.com/alexdauph/IPS-100/wiki/Vue-d'ensemble)
+* [Logiciel pilote](https://github.com/alexdauph/IPS-100/wiki/Logiciel-pilote)
 * [Prise de contact avec l'ordinateur](https://github.com/alexdauph/IPS-100/wiki/Prise-de-contact)
 * [Protocole de communication](https://github.com/alexdauph/IPS-100/wiki/Protocole-de-communication)
 
