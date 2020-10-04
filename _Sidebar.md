@@ -9,7 +9,7 @@
 * [MOTOROLA](https://github.com/alexdauph/IPS-100/wiki/MOTOROLA)
 
 # Autres
-## Dépannage
+##  Dépannage
 
 # Vidéos
 * [Liste de lecture](https://www.youtube.com/playlist?list=PLYlZ43pC6QAuAs4NA6EbOarvavoVzW4GN)
