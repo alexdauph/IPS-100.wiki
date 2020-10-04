@@ -3,7 +3,7 @@ Le tableau suivant représente tous les codes de résultats possibles et leur ca
 
 |     Code    |     Nom                 |     Résultat         |     Description                                                   |
 |-------------|-------------------------|----------------------|-------------------------------------------------------------------|
-|     0x00    |     COM_OK              |     SUCCES           |     Port   COM ouvert                                             |
+|     **0x00**    |     COM_OK              |     SUCCES           |     Port   COM ouvert                                             |
 |     0x01    |     COM_ERROR           |     ERREUR           |     Impossible d'ouvrir ce port COM                               |
 |     0x02    |     COM_FAIL            |     ERREUR           |     Impossible   d'ouvrir le port COM reçu par le constructeur    |
 |             |                         |                      |                                                                   |
