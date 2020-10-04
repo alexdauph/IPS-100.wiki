@@ -17,7 +17,7 @@
 
  **Dépannage**
 * [Pannes logicielles](https://github.com/alexdauph/IPS-100/wiki/Pannes-logicielles)
-* [Pannes matérielles](https://github.com/alexdauph/IPS-100/wiki/Pannes-materielles)
+* [Pannes matérielles](https://github.com/alexdauph/IPS-100/wiki/Pannes-matérielles)
 * [Codes de résultat](https://github.com/alexdauph/IPS-100/wiki/Codes-de-resultat)
 
  **Construction**
