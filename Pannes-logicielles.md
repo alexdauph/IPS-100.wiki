@@ -10,4 +10,9 @@ Il est possible que l’usager déconnecte accidentellement le module IPS-100. L
 Une fois ces étapes complétées, la connexion est rétablie et l’application peut continuer. Il est important de noter que **la commande envoyée à l’étape 2 ne sera pas complétée** et aura toujours le code de résultat « 0x12 (LPC_LOST) » de type « ERREUR ». 
 
 ## Erreur de temporisation
-Les erreurs de temporisation correspondent à une mauvaise temporisation du flux des données entre l’application et le matériel. Bien que ce type d’erreur soit très rare, un mécanisme de correction est implémenté dans le logiciel pilote. Ce mécanisme est presque identique à celui utilisé pour les déconnexions accidentelles. Les étapes sont pareilles, mais le code de résultat est « 0x13 (LPC_ERROR) » de type « ERREUR ». 
+Les erreurs de temporisation correspondent à une mauvaise temporisation du flux des données entre l’application et le matériel. Bien que ce type d’erreur soit très rare, un mécanisme de correction est implémenté dans le logiciel pilote. Ce mécanisme est presque identique à celui utilisé pour les déconnexions accidentelles. Les étapes sont pareilles, mais le code de résultat est « 0x13 (LPC_ERROR) » de type « ERREUR ».
+
+# Images
+[Déconnexion accidentelle](https://i.imgur.com/77cyGlU.png)
+[Code de résultat « 0x12 (LPC_LOST) » ](https://i.imgur.com/tJWUEgZ.png)
+[Erreur de temporisation](https://i.imgur.com/3cpHLdH.png)
