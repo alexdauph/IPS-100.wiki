@@ -3,3 +3,4 @@ Le transfert de données se fait selon un protocole de communication sur mesure.
 
 # Images
 ![Algorithme](https://i.imgur.com/K5v9sqJ.png)
+<br/>**_Algorithme_**<br/><br/>
