@@ -5,7 +5,7 @@ Les pannes logicielles correspondent à un bris de protocole entre l’applicati
 Il est possible que l’usager déconnecte accidentellement le module IPS-100. Les étapes du mécanisme de rétablissement du lien virtuel sont les suivantes. 
 1. Rebrancher le module IPS-100 via son connecteur Micro-USB.
 2. Interagir avec l’appareil en effectuant n’importe quelle requête.
-3. Entrer le numéro du port COM virtuel utilisé lorsque la console affiche « Entrez le numéro du port COM : ».
+3. Entrer le numéro du port COM virtuel utilisé lorsque la console affiche « Entrez le numéro du port COM : ». 
 Une fois ces étapes complétées, la connexion est rétablie et l’application peut continuer. Il est important de noter que la commande envoyée à l’étape 2 ne sera pas complétée et aura toujours le code de résultat « 0x12 (LPC_LOST) » de type « ERREUR ». 
 
 ## Erreur de temporisation
