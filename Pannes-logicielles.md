@@ -7,7 +7,7 @@ Il est possible que l’usager déconnecte accidentellement le module IPS-100. L
 2. Interagir avec l’appareil en effectuant n’importe quelle requête.
 3. Entrer le numéro du port COM virtuel utilisé lorsque la console affiche « Entrez le numéro du port COM : ».
 
-Une fois ces étapes complétées, la connexion est rétablie et l’application peut continuer. Il est important de noter que la commande envoyée à l’étape 2 ne sera pas complétée et aura toujours le code de résultat « 0x12 (LPC_LOST) » de type « ERREUR ». 
+Une fois ces étapes complétées, la connexion est rétablie et l’application peut continuer. Il est important de noter que **la commande envoyée à l’étape 2 ne sera pas complétée** et aura toujours le code de résultat « 0x12 (LPC_LOST) » de type « ERREUR ». 
 
 ## Erreur de temporisation
 Les erreurs de temporisation correspondent à une mauvaise temporisation du flux des données entre l’application et le matériel. Bien que ce type d’erreur soit très rare, un mécanisme de correction est implémenté dans le logiciel pilote. Ce mécanisme est presque identique à celui utilisé pour les déconnexions accidentelles. Les étapes sont pareilles, mais le code de résultat est « 0x13 (LPC_ERROR) » de type « ERREUR ». 
