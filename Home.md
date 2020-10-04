@@ -1,1 +1,1 @@
-Welcome to the IPS-100 wiki!
+Ce wiki fournit une explication détaillée du module IPS-100
