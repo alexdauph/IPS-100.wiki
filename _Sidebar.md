@@ -4,13 +4,13 @@
 
 **Périphériques**
 
-* [UART3](https://www.youtube.com/)
-* [RS232](https://www.youtube.com/)
-* [EEPROM](https://www.youtube.com/)
-* [GPIO](https://www.youtube.com/)
-* [MOTOROLA](https://www.youtube.com/)
+* [UART3](https://github.com/alexdauph/IPS-100/wiki/UART3)
+* [RS232](https://github.com/alexdauph/IPS-100/wiki/RS232)
+* [EEPROM](https://github.com/alexdauph/IPS-100/wiki/EEPROM)
+* [GPIO](https://github.com/alexdauph/IPS-100/wiki/GPIO)
+* [MOTOROLA](https://github.com/alexdauph/IPS-100/wiki/MOTOROLA)
 
 **Vidéos**
 
-* [Liste de lecture](https://www.youtube.com/)
+* [Liste de lecture](https://www.youtube.com/playlist?list=PLYlZ43pC6QAuAs4NA6EbOarvavoVzW4GN)
 
