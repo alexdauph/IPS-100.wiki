@@ -1,0 +1,9 @@
+# Description
+Idéalement, le circuit imprimé est manufacturé en entreprise. De cette façon, sa superficie est minimale et l’assemblage est très rapide puisqu’il n’est pas nécessaire d’installer les vias manuellement. Toutefois, [une version plus simple](https://github.com/alexdauph/IPS-100/tree/main/board/v2.0) (traces et espaces plus larges) est disponible si l’usager désire produire le circuit imprimé lui-même avec un procédé maison. Cette version n’a pas d’indicateurs lumineux pour les lignes TXD et RXD du UART1 et UART3.
+
+## Liste des composants
+La liste suivante contient le circuit imprimé et tous les composants requis pour assembler un module IPS-100 [v3.0](https://github.com/alexdauph/IPS-100/tree/main/board/v3.0) selon les recommandations. Cependant, certaines pièces ne sont pas essentielles au fonctionnement et peuvent être omises si elles ne sont pas disponibles. D’abord les diodes électroluminescentes ne servent seulement que de témoins lumineux du niveau de tension sur les lignes TXD et RXD des UART1 et UART3. Leur absence ne nuira pas au bon fonctionnement du module. Conséquemment, les comparateurs utilisés pour les alimenter peuvent eux aussi être omis. De plus, les connecteurs machinés femelles, servant de bases pour les circuits intégrés, sont recommandés pour faciliter le remplacement de composants potentiellement défectueux, mais ne sont pas essentiels.
+Le prix des composants correspond au prix sur Digikey.ca lorsque les pièces sont achetées individuellement. Des économies substantielles pourraient être réalisées en achetant de grandes quantités.
+
+
+# Images
