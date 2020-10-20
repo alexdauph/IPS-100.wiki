@@ -14,5 +14,14 @@ L’assemblage d’un module IPS-100 devrait durer moins d'une heure et demi pou
 Lorsque toutes ces pièces sont assemblées, les circuits intégrés et la plaquette LPC1769 peuvent être insérés dans leur base respective.
 
 # Images
-![Déconnexion accidentelle](https://i.imgur.com/77cyGlU.png)
-<br/>**_Déconnexion accidentelle_**<br/><br/>
+![Dessin de placement des pièces - côté composant](https://i.imgur.com/alerTw7.png)
+<br/>**_Dessin de placement des pièces - côté composant_**<br/><br/>
+
+![Dessin de placement des pièces - côté soudure](https://i.imgur.com/j46OLQQ.png)
+<br/>**_Dessin de placement des pièces - côté soudure_**<br/><br/>
+
+![Imprimé des couches de cuivre - côté composant](https://i.imgur.com/z3TDmn4.png)
+<br/>**_Imprimé des couches de cuivre - côté composant_**<br/><br/>
+
+![Imprimé des couches de cuivre - côté soudure](https://i.imgur.com/oENASKK.png)
+<br/>**_Imprimé des couches de cuivre - côté soudure_**<br/><br/>
