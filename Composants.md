@@ -46,5 +46,3 @@ Le prix des composants correspond au prix sur Digikey.ca lorsque les pièces son
 |     USB Micro      |     https://www.digikey.ca/product-detail/en/adafruit-industries-llc/1833/1528-1383-ND/5629431             |
 
 **_Lien Internet_**<br/><br/>
-
-# Images
