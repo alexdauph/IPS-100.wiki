@@ -31,7 +31,20 @@ Le prix des composants correspond au prix sur Digikey.ca lorsque les pièces son
 | 2   |                   |                                                                       | PINHD-01X27F      | 01X27F            | Connecteur machiné femelle                                         |       |
 |     |                   |                                                                       |                   |                   |                                                                    | 69.93 |
 
-<br/>**_Liste des composants_**<br/><br/>
+**_Liste des composants_**<br/><br/>
 
+|     Composant      |     Lien Internet                                                                                          |
+|--------------------|------------------------------------------------------------------------------------------------------------|
+|     LPC1769        |     https://www.digikey.ca/product-detail/en/nxp-usa-inc/OM13085UL/568-12843-ND/5699853                    |
+|     DB9            |     https://www.digikey.ca/product-detail/en/assmann-wsw-components/A-DS-09-A-KG-T2S/AE10968-ND/1241804    |
+|     Resistances    |     https://www.digikey.ca/product-detail/en/yageo/RC1206JR-071KL/311-1-0KERDKR-ND/735080                  |
+|     EEPROM         |     https://www.digikey.ca/product-detail/en/microchip-technology/24LC256-I-P/24LC256-I-P-ND/273431        |
+|     PCF8574        |     https://www.digikey.ca/product-detail/en/texas-instruments/PCF8574N/296-13109-5-ND/484957              |
+|     LM393          |     https://www.digikey.ca/product-detail/en/texas-instruments/LM393DR/296-1015-1-ND/404839                |
+|     MAX233         |     https://www.digikey.ca/product-detail/en/maxim-integrated/MAX233CPP-G36/MAX233CPP-G36-ND/1091245       |
+|     LED            |     https://www.digikey.ca/product-detail/en/kingbright/APTR3216PBC-A/754-1169-1-ND/1747886                |
+|     USB Micro      |     https://www.digikey.ca/product-detail/en/adafruit-industries-llc/1833/1528-1383-ND/5629431             |
+
+**_Lien Internet_**<br/><br/>
 
 # Images
