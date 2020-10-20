@@ -5,7 +5,6 @@ Idéalement, le circuit imprimé est manufacturé en entreprise. De cette façon
 La liste suivante contient le circuit imprimé et tous les composants requis pour assembler un module [IPS-100 v3.0](https://github.com/alexdauph/IPS-100/tree/main/board/v3.0) selon les recommandations. Cependant, certaines pièces ne sont pas essentielles au fonctionnement et peuvent être omises si elles ne sont pas disponibles. D’abord les diodes électroluminescentes ne servent seulement que de témoins lumineux du niveau de tension sur les lignes TXD et RXD des UART1 et UART3. Leur absence ne nuira pas au bon fonctionnement du module. Conséquemment, les comparateurs utilisés pour les alimenter peuvent eux aussi être omis. De plus, les connecteurs machinés femelles, servant de bases pour les circuits intégrés, sont recommandés pour faciliter le remplacement de composants potentiellement défectueux, mais ne sont pas essentiels.
 Le prix des composants correspond au prix sur Digikey.ca lorsque les pièces sont achetées individuellement. Des économies substantielles pourraient être réalisées en achetant de grandes quantités.
 
-<br/>
 | Qté | Valeur            | Mnémonique                                                            | Numero de pièce   | Boîtier           | Description                                                        | Prix  |
 |-----|-------------------|-----------------------------------------------------------------------|-------------------|-------------------|--------------------------------------------------------------------|-------|
 | 4   | PINHD-02X03M      | JP1, JP5, JP7, JP8                                                    | PINHD-02X03M      | 02X03M            | Connecteur non-machiné mâle                                        |       |
@@ -30,6 +29,7 @@ Le prix des composants correspond au prix sur Digikey.ca lorsque les pièces son
 | 4   |                   |                                                                       | PINHD-01X10F      | 01X10F            | Connecteur machiné femelle                                         |       |
 | 2   |                   |                                                                       | PINHD-01X27F      | 01X27F            | Connecteur machiné femelle                                         |       |
 |     |                   |                                                                       |                   |                   |                                                                    | 69.93 |
+
 <br/>**_Liste des composants_**<br/><br/>
 
 
