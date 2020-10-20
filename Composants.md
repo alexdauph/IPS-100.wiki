@@ -6,4 +6,29 @@ La liste suivante contient le circuit imprimé et tous les composants requis pou
 Le prix des composants correspond au prix sur Digikey.ca lorsque les pièces sont achetées individuellement. Des économies substantielles pourraient être réalisées en achetant de grandes quantités.
 
 
+| Qté | Valeur            | Mnémonique                                                            | Numero de pièce   | Boîtier           | Description                                                        | Prix  |
+|-----|-------------------|-----------------------------------------------------------------------|-------------------|-------------------|--------------------------------------------------------------------|-------|
+| 4   | PINHD-02X03M      | JP1, JP5, JP7, JP8                                                    | PINHD-02X03M      | 02X03M            | Connecteur non-machiné mâle                                        |       |
+| 1   | PINHD-02X13M      | JP2                                                                   | PINHD-02X13M      | 02X13M            | Connecteur non-machiné mâle                                        |       |
+| 2   | PINHD-01X02M      | JP4, JP13                                                             | PINHD-01X02M      | 01X02M            | Connecteur non-machiné mâle                                        |       |
+| 4   | PINHD-02X05M      | JP9, JP10, JP11, JP12                                                 | PINHD-02X05M      | 02X05M            | Connecteur non-machiné mâle                                        |       |
+| 2   | LED_BLEU          | LED1,LED4                                                             | LED_E             | LED_1206          | Diode électroluminescente bleue                                    | 1.78  |
+| 2   | LED_JAUNE         | LED2,LED3                                                             | LED_E             | LED_1206          | Diode électroluminescente jaune                                    | 1.78  |
+| 1   | LPC1769           | M1                                                                    | LPC1769           | LPC1769           | Plaquette LPC1769 d'Embedded Artists                               | 40.08 |
+| 1   | MICR-USB_BREAKOUT | M2                                                                    | MICR-USB_BREAKOUT | MICR-USB_BREAKOUT | Adapteur Micro-USB vers trous espacés de 100mil                    | 2.26  |
+| 1   | DB9_MALE _90      | M3                                                                    | DB9_MALE _90      | DB9_MALE _90      | Connecteur DB9 mâle 90 degrés                                      | 1.16  |
+| 16  | 1K                | R1, R2, R3, R4, R5, R6, R7, R8, R9, R10, R11, R12, R13, R14, R15, R16 | R-US_R1206        | R1206             | Resistance                                                         | 1.57  |
+| 4   | 330R              | R17, R18, R19, R20                                                    | R-US_R1206        | R1206             | Resistance                                                         | 0.64  |
+| 1   | 24LC256P          | U1                                                                    | 24LC256P          | DIL08             | EEPROM 32K x 8 avec interface I2C                                  | 1.02  |
+| 4   | PCF8574P          | U2, U3, U4, U5                                                        | PCF8574P          | DIL16             | Interface parallèle de 8 bits pour entrées/sorties sur bus I2C     | 10.24 |
+| 2   | LM393D            | U6, U2                                                                | LM393D            | SO08              | Comparateur double                                                 | 1.16  |
+| 2   | MAX233A           | U8, U9                                                                | MAX233ACPP        | DIL20             | Traducteurs de niveau 2x RS-232 à TTL/CMOS et 2x TTL/CMOS à RS-232 | 3.24  |
+| 1   |                   |                                                                       | CIRCUIT_IMPRIME   |                   | Circuit imprimé conçu pour le module IPS-100                       | 5.00  |
+| 5   |                   |                                                                       | PINHD-01X03F      | 01X03F            | Connecteur machiné femelle                                         |       |
+| 3   |                   |                                                                       | PINHD-01X04F      | 01X04F            | Connecteur machiné femelle                                         |       |
+| 8   |                   |                                                                       | PINHD-01X08F      | 01X08F            | Connecteur machiné femelle                                         |       |
+| 4   |                   |                                                                       | PINHD-01X10F      | 01X10F            | Connecteur machiné femelle                                         |       |
+| 2   |                   |                                                                       | PINHD-01X27F      | 01X27F            | Connecteur machiné femelle                                         |       |
+|     |                   |                                                                       |                   |                   |                                                                    | 69.93 |
+
 # Images
