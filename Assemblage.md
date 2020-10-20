@@ -1,7 +1,7 @@
 # Description
 La construction d’un module IPS-100 est relativement rapide puisque la plupart des composants sont de type « through hole ». Il est recommandé d’installer les circuits intégrés et la plaquette LPC1769 sur des bases faites de connecteurs machinés femelles. De cette façon, il est facile de les remplacer en cas de bris. Ce chapitre présente le circuit imprimé, les différents composants nécessaires et explique où et comment les assembler.
 
-# Construction
+## Construction
 L’assemblage d’un module IPS-100 devrait durer moins d'une heure et demi pour un utilisateur familier avec la soudure. Pour une efficacité maximale, il est recommandé d’assembler les pièces dans l’ordre suivant : 
 1. Résistances
 2. Diodes électroluminescentes
@@ -13,4 +13,6 @@ L’assemblage d’un module IPS-100 devrait durer moins d'une heure et demi pou
 
 Lorsque toutes ces pièces sont assemblées, les circuits intégrés et la plaquette LPC1769 peuvent être insérés dans leur base respective.
 
-#Images
+# Images
+![Déconnexion accidentelle](https://i.imgur.com/77cyGlU.png)
+<br/>**_Déconnexion accidentelle_**<br/><br/>
