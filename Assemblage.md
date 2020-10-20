@@ -10,6 +10,7 @@ L’assemblage d’un module IPS-100 devrait durer moins d'une heure et demi pou
 5. Connecteurs machinés femelles
 6. Connecteurs non machinés mâles
 7. Connecteur DB9 mâle 90 degrés
+
 Lorsque toutes ces pièces sont assemblées, les circuits intégrés et la plaquette LPC1769 peuvent être insérés dans leur base respective.
 
 #Images
